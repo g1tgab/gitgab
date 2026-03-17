@@ -1,0 +1,195 @@
+body{ 
+    background-image:url(images/background.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+.content{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(3, 104, 147);
+    border-style:solid;
+    border-radius: 30px;
+    border-width: 10px;
+    border-color: rgb(121, 199, 240);
+    opacity: 80%;
+    width: 300px;
+    height: 500px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.title{
+    opacity: 100%;
+    display: flex;
+    justify-content: center;
+    color: azure;
+    position: relative;
+    top: 0px;
+    left: 0px;
+    right: 120px;
+}
+#Username{
+    border-style: solid;
+    border-radius: 10px;
+    border-color: rgb(147, 194, 255);
+    border-width: 5px;;
+    height: 20px;
+    width: 160px;
+    position:absolute;
+    top:25px;
+    left: 150px;
+    right: 1px;
+}
+.username{
+    opacity: 100;
+    display: flex;
+    justify-content: center;
+    color: aliceblue;
+    position: relative;
+    top: 10px;
+    left: -80px;
+    right: 150px;
+    
+}
+#Password{
+    border-style: solid;
+    border-radius: 10px;
+    border-color: rgb(147, 194, 255);
+    border-width: 5px;;
+    height: 20px;
+    width: 160px;
+    position:absolute;
+    top:30px;
+    left: 150px;
+    right: 1px;
+}
+.password{
+    display: flex;
+    justify-content: center;
+    color: rgb(254, 254, 254);
+    position: relative;
+    top: 50px;
+    left: -80px;
+    right: 150px;
+   
+}
+#login{
+    border-color: rgb(186, 215, 247);
+    background-color: rgb(107, 160, 235);
+    color: aliceblue;
+    font-weight: bolder;
+    width: 90px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 100px;
+    left: 105px;
+}
+.continue{
+    font-size: 15px;
+    color: rgb(0, 36, 68);
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 90px;
+    left: 0px;
+    right: 1px;
+}
+#check{
+    border-style: solid;
+    border-width: 30px;
+    border-radius: 200%;
+    position: relative;
+    left:-5px;
+    top: -2px;
+}
+.remember{
+    border-radius: 30px;
+    border-style: s ;
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    position:relative;
+    top:100px;
+    left: 0px;
+    right: 1px;
+}
+.others a{
+    text-decoration: none;
+    position: relative;
+    top: 80px;
+    left: 0px;
+    right: 1px;
+}
+#google{
+    text-decoration: none;
+    border-color: rgb(186, 215, 247);
+    background-color: rgb(107, 160, 235);
+    color: aliceblue;
+    font-weight: bolder;
+    width: 190px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -5px;
+    left: 55px;
+}
+#twitter{
+    border-color: rgb(186, 215, 247);
+    background-color: rgb(2, 169, 169);
+    color: aliceblue;
+    font-weight: bolder;
+    width: 190px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 0px;
+    left: 55px;
+}
+#facebook{
+    border-color: rgb(186, 215, 247);
+    background-color: rgb(107, 160, 235);
+    color: aliceblue;
+    font-weight: bolder;
+    width: 190px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 5px;
+    left: 55px;
+}
+#microsoft{
+    border-color: rgb(186, 215, 247);
+    background-color: rgb(107, 160, 235);
+    color: aliceblue;
+    font-weight: bolder;
+    width: 190px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 10px;
+    left: 55px;
+}
+#createaccount{
+    border-radius: 20px;
+    border-color: rgb(186, 215, 247);
+    background-color: rgb(107, 160, 235);
+    color: aliceblue;
+    font-weight: bolder;
+    width: 130px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 20px;
+    left: 85px;
+}
+.copyright{
+    color: white;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 100px;
+}
